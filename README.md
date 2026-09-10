@@ -4,7 +4,7 @@
 I'm an engineer with a deep passion for sports data analysis. I'm dedicated to transforming complex numbers into clear insights and engaging narratives, using a problem-solving approach
 
 **Key Skills**
-- **Languages & Tools:** Python, SQL, Tableau
+- **Languages & Tools:** Python, SQL, Tableau, Streamlit, VSC
 - **Areas:** Machine Learning, Statistical Analysis, Data Visualization, Data Storytelling
 - **Specialization:** Sports Performance, Game Statistics, Industry Trends
 
